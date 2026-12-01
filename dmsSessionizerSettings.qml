@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -55,7 +56,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             width: parent.width
             text: root.loadValue("projectsDir", "") 
             placeholderText: "~/projects/, ~/dotfiles, ~/work/"
@@ -97,7 +98,7 @@ PluginSettings {
         color: Theme.surfaceText
     }
 
-    DankDropdown {
+    DDropdown {
         id: terminalDropdown
         text: "Terminal Emulator"
         description: "Select your preferred terminal emulator"
@@ -137,7 +138,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             width: parent.width
             text: root.loadValue("customTerminal", "") 
             placeholderText: "my-terminal"
@@ -148,7 +149,7 @@ PluginSettings {
 
     }
 
-    DankDropdown {
+    DDropdown {
         id: terminalBehaviorDropdown
         text: "Terminal Behavior"
         description: "How to handle terminal windows when opening sessions"
@@ -243,7 +244,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             id: triggerField
             width: parent.width
             text: root.loadValue("trigger", "tm")
@@ -289,7 +290,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             id: killPrefixField
             width: parent.width
             text: root.loadValue("killPrefix", "!")
@@ -338,7 +339,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             id: maxResultsField
             width: parent.width
             text: root.loadValue("maxResults", "50")
